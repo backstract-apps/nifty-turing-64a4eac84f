@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nifty-turing-64a4eac84f-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: nifty-turing-64a4eac84f
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
